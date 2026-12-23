@@ -85,7 +85,7 @@ jobs:
           cd "$GITHUB_WORKSPACE"
           python3 v3.6/tests/evaluate_linter.py
       - name: Retain Thunderbird lint evidence
-        if: always()
+        if: ${{ always() && github.ref != 'refs/heads/main' }}
         uses: actions/upload-artifact@v4
         with:
           name: lookout-mily-3.6.0-lint-report
@@ -93,7 +93,7 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
       - name: Publish test-only XPI artifact
-        if: always()
+        if: ${{ always() && github.ref != 'refs/heads/main' }}
         uses: actions/upload-artifact@v4
         with:
           name: lookout-mily-3.6.0-unsigned-test

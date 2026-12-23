@@ -1,4 +1,4 @@
-name: LookOut-Mily 3.7 validation and release
+name: LookOut-Mily 3.7 validation
 on:
   push:
     branches: [main]
@@ -45,12 +45,5 @@ jobs:
           node verify.js "$GITHUB_WORKSPACE/lookout-mily-3.7.0-atn.xpi" --report-format json > "$GITHUB_WORKSPACE/atn-lint-report.json"
           cd "$GITHUB_WORKSPACE"
           python3 -c 'import json; j=json.load(open("atn-lint-report.json")); assert all(j["summary"][k]==0 for k in ("error","hold","warning","info")), j["findings"]; print(j["summary"])'
-      - uses: actions/upload-artifact@v4
-        with:
-          name: LookOut-Mily-3.7.0-verified
-          path: |
-            lookout-mily-3.7.0.xpi
-            lookout-mily-3.7.0-atn.xpi
-            SHA256SUMS-3.7.0.txt
-            atn-lint-report.json
-
+      - name: Report only (release XPI and evidence are committed)
+        run: cat atn-lint-report.json
