@@ -17,6 +17,18 @@
 
 La 3.6.0 es la **versión pública de GitHub**, aprobada para distribución por el mantenedor y probada mediante una batería automatizada. La instalación en Thunderbird ya fue confirmada. La validación seguirá ampliándose con correos reales y pruebas de migración; la revisión en el catálogo ATN es independiente y no acepta la variante con update_url externo. Thunderbird no exige firma ATN para instalar el XPI.
 
+## Verificación independiente · 23/12/2026
+
+| Evidencia | Resultado |
+|---|---|
+| XPI oficial y compilación independiente | ✅ Idénticos, 48 140 bytes |
+| SHA-256 | `9a98915aa502f0b1b9e0a73284b882c41d75981bbb0f0e3f5d4ae1959b7db860` |
+| Corpus público TNEF | ✅ 12/12 nombres y conteos |
+| Fixtures sintéticos, preservación, S/MIME y actualización | ✅ Pruebas aprobadas |
+| Thunderbird real en laptop HW | ⏳ Prueba de instalación, extracción, reinicio y migración pendiente |
+
+La versión 3.6.0 no se recompiló ni reetiquetó durante esta auditoría: el XPI publicado ya coincidía byte por byte. Para QA, utilizar un perfil aislado, correos sintéticos y verificar que el original nunca se modifica. Las capturas reales de esa instalación se incorporarán después de la prueba en HW.
+
 ## Qué mejora la versión 3.6
 
 - **Nueva interfaz:** panel de adjuntos y opciones más simples, tema claro/oscuro y diseño adaptable.
