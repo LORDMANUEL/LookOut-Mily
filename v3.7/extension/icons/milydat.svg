@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Milydat">
+  <defs>
+    <linearGradient id="milydatBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f69af"/>
+      <stop offset="100%" stop-color="#0b8f6a"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#milydatBg)"/>
+  <path d="M16 22c0-2.2 1.8-4 4-4h24c2.2 0 4 1.8 4 4v20c0 2.2-1.8 4-4 4H20c-2.2 0-4-1.8-4-4V22Z" fill="#ffffff" fill-opacity="0.16"/>
+  <path d="M16 23.5 32 35l16-11.5" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 21.5 26 31l6-6 6 6 8-9.5" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="49" cy="49" r="7" fill="#ffffff"/>
+  <path d="M46 49h6" stroke="#0b8f6a" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M49 46v6" stroke="#0b8f6a" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

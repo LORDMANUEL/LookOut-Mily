@@ -1,3 +1,11 @@
+## 3.7.0 · Aurora — 2026-12-23
+
+- Recuperación TNEF completa y parcial segura, comprobación de atributos vacíos y truncados.
+- Copia marcada si hubo daño o no fue posible recuperar, sin modificar el cuerpo; winmail.dat y originales preservados.
+- Bloqueo concurrente por huella, registro de conversiones serializado, eliminación de permiso messagesDelete.
+- Interfaz zafiro/menta/dorado; botón de guardado arriba y aviso de cambios pendientes.
+- Paquetes GitHub y ATN pre-revisión separados; linter ATN 83/83 y pruebas reales Thunderbird 162.
+
 # Registro de cambios — LookOut-Mily
 
 El proyecto distingue **código en desarrollo** de **versión publicada**. Los cambios no se consideran disponibles en Thunderbird hasta que se firmen, publiquen y prueben.

@@ -1,0 +1,13 @@
+{
+  "applicationVersion": "162.0.1",
+  "checks": 83,
+  "schema": "release-mv2",
+  "findings": [],
+  "summary": {
+    "error": 0,
+    "hold": 0,
+    "warning": 0,
+    "info": 0,
+    "byRule": {}
+  }
+}

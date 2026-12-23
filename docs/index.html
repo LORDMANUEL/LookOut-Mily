@@ -47,7 +47,7 @@
         <a href="#versiones">Versiones</a>
         <a href="#preguntas">Preguntas</a>
       </nav>
-      <a class="nav-download" href="#descargar"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Descargar 3.6</a>
+      <a class="nav-download" href="#descargar"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Descargar 3.7</a>
       <details class="mobile-menu">
         <summary aria-label="Abrir menú de navegación"><span></span><span></span><span></span></summary>
         <nav aria-label="Navegación móvil">
@@ -65,18 +65,18 @@
     <section class="hero" id="inicio" aria-labelledby="hero-title">
       <div class="hero-grid container">
         <div class="hero-content">
-          <div class="release-eyebrow"><span class="pulse"></span> NUEVA VERSIÓN <strong>3.6.0</strong><span class="eyebrow-divider"></span> Versión pública disponible</div>
+          <div class="release-eyebrow"><span class="pulse"></span> NUEVA VERSIÓN <strong>3.6.0</strong><span class="eyebrow-divider"></span> Edición Aurora · instalación manual</div>
           <h1 id="hero-title">Outlook envió <span class="strike-mark">winmail.dat</span>.<br><span class="hero-gradient">Tú recibe archivos.</span></h1>
           <p class="hero-lede">Recupera documentos, imágenes y adjuntos de correos de Microsoft Outlook directamente en Thunderbird. Sin complicaciones, sin convertir toda tu bandeja y <strong>sin borrar el mensaje original</strong>.</p>
           <div class="hero-buttons">
-            <a class="btn btn-primary" href="https://github.com/LORDMANUEL/LookOut-Mily/releases/download/v3.6.0/lookout-mily-3.6.0.xpi" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Descargar 3.6.0</a>
+            <a class="btn btn-primary" href="https://raw.githubusercontent.com/LORDMANUEL/LookOut-Mily/main/lookout-mily-3.7.0.xpi" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Descargar 3.7.0</a>
             <a class="btn btn-outline" href="#como-funciona">Ver cómo funciona <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
-          <div class="hero-smallnote"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg> Edición pública de GitHub. Instalada correctamente en Thunderbird; se amplían las pruebas con correos reales. No necesita firma ATN para su instalación. <a href="#versiones">Ver estado</a>.</div>
+          <div class="hero-smallnote"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg> Edición GitHub de la 3.7 para instalación piloto. Probada en Thunderbird 162 con correos ficticios. El XPI GitHub no necesita firma ATN para su instalación; la revisión de la tienda es independiente. <a href="#versiones">Ver estado</a>.</div>
           <div class="hero-metrics" aria-label="Resultados de pruebas automatizadas">
             <div><strong>12/12</strong><span>muestras TNEF reales</span></div>
             <div><strong>128+</strong><span>Thunderbird declarado</span></div>
-            <div><strong>0</strong><span>fallos inesperados del linter</span></div>
+            <div><strong>0</strong><span>hallazgos linter edición ATN</span></div>
           </div>
         </div>
         <div class="hero-art" role="img" aria-label="Representación de un correo Outlook con winmail.dat que LookOut-Mily convierte en archivos PDF, Excel y JPG; el correo original permanece.">
@@ -158,6 +158,18 @@
       </div>
     </section>
 
+    <section class="section aurora-section" id="aurora">
+  <div class="container">
+    <div class="section-heading"><span class="section-kicker">AURORA / 3.7.0</span><h2>Una experiencia más clara. Tu correo intacto.</h2><p>Abre el correo y recibe la copia convertida directamente. Si hay daño, obtén los adjuntos íntegros y una copia identificada como parcial; el diagnóstico aparece en un aviso opcional, no en el cuerpo.</p></div>
+    <div class="aurora-grid">
+      <article><img src="screenshots/v3.7/01-configuracion.png" alt="LookOut-Mily 3.7 Aurora instalado en Thunderbird 162" loading="lazy"><h3>Activar y guardar</h3><p>Opciones claras, conversión al abrir y conservación del original.</p></article>
+      <article><img src="screenshots/v3.7/02-correo-parcial.png" alt="Correo parcial con mensaje original íntegro y winmail.dat" loading="lazy"><h3>Recuperación parcial</h3><p>Dos archivos verificados y el contenedor original. Texto sin avisos añadidos.</p></article>
+      <article><img src="screenshots/v3.7/03-conversion-completa.png" alt="Matriz real de cuatro originales y cuatro copias en Thunderbird" loading="lazy"><h3>Validación real</h3><p>Cuatro casos probados, hashes exactos, linter ATN: 83 checks y cero hallazgos.</p></article>
+    </div>
+    <div class="aurora-download"><a class="btn btn-primary" href="https://raw.githubusercontent.com/LORDMANUEL/LookOut-Mily/main/lookout-mily-3.7.0.xpi">Descargar 3.7 GitHub</a> <a class="btn btn-outline" href="https://raw.githubusercontent.com/LORDMANUEL/LookOut-Mily/main/lookout-mily-3.7.0-atn.xpi">XPI para revisión ATN</a> <a href="https://github.com/LORDMANUEL/LookOut-Mily/blob/main/v3.7/README.md">Manual y pruebas</a><p>Instalación manual piloto: la actualización automática permanece en 3.6.0. La edición ATN aún requiere revisión de la tienda.</p></div>
+  </div>
+</section>
+
     <section class="section version-section" id="versiones">
       <div class="container version-grid">
         <div class="version-lead">
@@ -189,7 +201,7 @@
     <section class="section download-section" id="descargar">
       <div class="container download-layout">
         <div class="download-copy">
-          <span class="section-kicker">DESCARGA</span><h2>Descarga ahora<br>LookOut-Mily 3.6.</h2><p>LookOut-Mily 3.6.0 está publicado en GitHub Releases. El XPI se distribuye directamente, con actualizaciones gestionadas desde GitHub. Para desplegarlo en muchas computadoras, valida primero una instalación piloto.</p>
+          <span class="section-kicker">DESCARGA</span><h2>Descarga ahora<br>LookOut-Mily 3.7.</h2><p>LookOut-Mily 3.7.0 está disponible como instalación manual piloto. La 3.6.0 sigue siendo el canal automático. Para desplegar en muchas computadoras, valida primero una instalación piloto.</p>
           <div class="download-actions"><a class="btn btn-primary dark-on-light" href="https://github.com/LORDMANUEL/LookOut-Mily/releases/download/v3.6.0/lookout-mily-3.6.0.xpi" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-download"/></svg> Descargar XPI 3.6.0</a><a class="btn btn-light-outline" href="https://addons.thunderbird.net/es/thunderbird/addon/lookout-mily/" target="_blank" rel="noopener noreferrer">Ver en Thunderbird Add-ons <svg class="icon"><use href="#i-external"/></svg></a></div>
           <p class="download-tip"><svg class="icon"><use href="#i-info"/></svg> Thunderbird permite instalar XPI autohospedados sin firma ATN obligatoria. Conserva un respaldo del perfil al realizar actualizaciones.</p>
         </div>
@@ -216,8 +228,8 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-main"><div class="footer-about"><a class="brand" href="#inicio"><span class="brand-icon"><img src="./assets/logo-64.png" alt="" width="34" height="34"></span><span class="brand-name">LookOut<span class="brand-highlight">Mily</span><small>para Thunderbird</small></span></a><p>Los adjuntos de Outlook, listos para trabajar en Thunderbird. Conversión TNEF de código abierto y una experiencia más sencilla.</p></div><div class="footer-column"><strong>Producto</strong><a href="#funciones">Características</a><a href="#como-funciona">Cómo funciona</a><a href="#versiones">Compatibilidad</a><a href="#descargar">Descargar 3.6.0</a></div><div class="footer-column"><strong>Recursos</strong><a href="https://github.com/LORDMANUEL/LookOut-Mily" target="_blank" rel="noopener noreferrer">Repositorio GitHub</a><a href="https://github.com/LORDMANUEL/LookOut-Mily/releases" target="_blank" rel="noopener noreferrer">Versiones</a><a href="https://github.com/LORDMANUEL/LookOut-Mily/pull/3" target="_blank" rel="noopener noreferrer">Desarrollo de 3.6</a><a href="https://github.com/LORDMANUEL/LookOut-Mily/issues" target="_blank" rel="noopener noreferrer">Reportar incidencia</a></div></div>
-    <div class="container footer-bottom"><span>LookOut-Mily · Adaptación y mantenimiento: Luis Manuel Fajardo Rivera · Basado en LookOut de Aron Rubin.</span><span>v3.6.0 · 2026</span></div>
+    <div class="container footer-main"><div class="footer-about"><a class="brand" href="#inicio"><span class="brand-icon"><img src="./assets/logo-64.png" alt="" width="34" height="34"></span><span class="brand-name">LookOut<span class="brand-highlight">Mily</span><small>para Thunderbird</small></span></a><p>Los adjuntos de Outlook, listos para trabajar en Thunderbird. Conversión TNEF de código abierto y una experiencia más sencilla.</p></div><div class="footer-column"><strong>Producto</strong><a href="#funciones">Características</a><a href="#como-funciona">Cómo funciona</a><a href="#versiones">Compatibilidad</a><a href="#descargar">Descargar 3.7.0</a></div><div class="footer-column"><strong>Recursos</strong><a href="https://github.com/LORDMANUEL/LookOut-Mily" target="_blank" rel="noopener noreferrer">Repositorio GitHub</a><a href="https://github.com/LORDMANUEL/LookOut-Mily/releases" target="_blank" rel="noopener noreferrer">Versiones</a><a href="https://github.com/LORDMANUEL/LookOut-Mily/pull/3" target="_blank" rel="noopener noreferrer">Desarrollo de 3.6</a><a href="https://github.com/LORDMANUEL/LookOut-Mily/issues" target="_blank" rel="noopener noreferrer">Reportar incidencia</a></div></div>
+    <div class="container footer-bottom"><span>LookOut-Mily · Adaptación y mantenimiento: Luis Manuel Fajardo Rivera · Basado en LookOut de Aron Rubin.</span><span>v3.7.0 · 2026</span></div>
   </footer>
 </body>
 </html>

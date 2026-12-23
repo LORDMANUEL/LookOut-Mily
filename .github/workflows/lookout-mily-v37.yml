@@ -1,0 +1,56 @@
+name: LookOut-Mily 3.7 validation and release
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'v3.7/**'
+      - 'lookout-mily-3.7.0*.xpi'
+      - '.github/workflows/lookout-mily-v37.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Build and verify exact distributed packages
+        run: |
+          sha256sum --check SHA256SUMS-3.7.0.txt
+          python3 v3.7/build_xpi.py
+          python3 v3.7/build_xpi.py --channel atn
+          sha256sum --check SHA256SUMS-3.7.0.txt
+          find v3.7/extension -name '*.js' -print0 | xargs -0 -n1 node --check
+      - name: Download pinned public corpus
+        run: |
+          mkdir -p v3.7/tests/fixtures
+          for name in one-file.tnef two-files.tnef data-before-name.tnef long-filename.tnef umlaut.tnef unicode-mapi-attr-name.tnef minimal_attachment.tnef MAPI_ATTACH_DATA_OBJ.tnef MAPI_OBJECT.tnef missing-filenames.tnef multi-value-attribute.tnef unicode-mapi-attr.tnef; do
+            curl -fsSL --retry 3 --max-time 30 "https://raw.githubusercontent.com/koodaamo/tnefparse/8b79230a6d81d37d2e623751dfbbdc1225844207/tests/examples/$name" -o "v3.7/tests/fixtures/$name"
+          done
+      - name: Regression suite and site
+        run: |
+          for test in v3.7/tests/test_*.js; do node "$test"; done
+          python3 v3.6/tests/test_smime.py
+          python3 site-tests/check_html.py
+          python3 v3.6/tests/test_release_docs.py
+      - name: Official Thunderbird ATN linter (pinned)
+        run: |
+          git clone https://github.com/thunderbird/webext-linter.git /tmp/thunderbird-linter
+          cd /tmp/thunderbird-linter
+          git checkout ccceed2c23beaa7a8681e9e65c236a41d89bd285
+          npm ci --ignore-scripts --no-audit --no-fund
+          node verify.js "$GITHUB_WORKSPACE/lookout-mily-3.7.0-atn.xpi" --report-format json > "$GITHUB_WORKSPACE/atn-lint-report.json"
+          cd "$GITHUB_WORKSPACE"
+          python3 -c 'import json; j=json.load(open("atn-lint-report.json")); assert all(j["summary"][k]==0 for k in ("error","hold","warning","info")), j["findings"]; print(j["summary"])'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LookOut-Mily-3.7.0-verified
+          path: |
+            lookout-mily-3.7.0.xpi
+            lookout-mily-3.7.0-atn.xpi
+            SHA256SUMS-3.7.0.txt
+            atn-lint-report.json
+

@@ -1,0 +1,366 @@
+{
+  "extensionName": {
+    "message": "LookOut-Mily"
+  },
+  "extensionDescription": {
+    "message": "Automatically converts TNEF / winmail.dat attachments and replaces the message with a clean copy containing normal attachments."
+  },
+  "actionTitle": {
+    "message": "LookOut-Mily"
+  },
+  "popupPageTitle": {
+    "message": "LookOut-Mily - TNEF Conversion"
+  },
+  "popupStatusLoading": {
+    "message": "Processing attachments..."
+  },
+  "popupStatusNoTab": {
+    "message": "The active tab could not be determined."
+  },
+  "popupStatusCommError": {
+    "message": "Error communicating with the add-on: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupStatusNoTnef": {
+    "message": "No TNEF / winmail.dat attachments were found in this message."
+  },
+  "popupSectionExtracted": {
+    "message": "📂 Files extracted from winmail.dat"
+  },
+  "popupSectionOriginal": {
+    "message": "📎 Original message attachments"
+  },
+  "popupButtonSaveAll": {
+    "message": "⬇ Save all"
+  },
+  "popupFooterRepo": {
+    "message": "Repository"
+  },
+  "popupFooterOptions": {
+    "message": "Options"
+  },
+  "popupBadgeTnef": {
+    "message": "TNEF"
+  },
+  "popupFileUnknown": {
+    "message": "unknown"
+  },
+  "popupButtonOpen": {
+    "message": "👁 Open"
+  },
+  "popupButtonOpenTitle": {
+    "message": "Open"
+  },
+  "popupButtonSave": {
+    "message": "↓ Save"
+  },
+  "popupButtonSaveTitle": {
+    "message": "Save"
+  },
+  "popupButtonSaved": {
+    "message": "✔ Already saved"
+  },
+  "popupPendingShort": {
+    "message": "⏳..."
+  },
+  "popupDoneOpen": {
+    "message": "✔ Opened"
+  },
+  "popupDoneSave": {
+    "message": "✔ Saved"
+  },
+  "popupSaveAllPending": {
+    "message": "⏳ Saving..."
+  },
+  "popupSaveAllDone": {
+    "message": "✔ All saved"
+  },
+  "popupErrorShort": {
+    "message": "✖ Error"
+  },
+  "optionsPageTitle": {
+    "message": "LookOut-Mily - Options"
+  },
+  "optionsHeading": {
+    "message": "LookOut-Mily - Options"
+  },
+  "optionsSectionAuto": {
+    "message": "Automatic conversion"
+  },
+  "optionsAutoConvertTitle": {
+    "message": "Automatically convert when opening the message"
+  },
+  "optionsAutoConvertDesc": {
+    "message": "Extracts files from winmail.dat as soon as you open the message, without needing to click the popup. The original winmail.dat is always preserved."
+  },
+  "optionsAutoSaveTitle": {
+    "message": "Automatically save to disk"
+  },
+  "optionsAutoSaveDesc": {
+    "message": "In addition to converting, downloads the extracted files directly to your Downloads folder."
+  },
+  "optionsReplaceTitle": {
+    "message": "Replace the message with a converted copy"
+  },
+  "optionsReplaceDesc": {
+    "message": "When possible, Milydat creates a new message with normal attachments, opens that copy, and moves the original message with winmail.dat to the Trash."
+  },
+  "optionsSectionNotif": {
+    "message": "Notifications and folder"
+  },
+  "optionsShowNotifTitle": {
+    "message": "Show notification when converting / saving"
+  },
+  "optionsShowNotifDesc": {
+    "message": "Shows a desktop notification reporting how many files were processed."
+  },
+  "optionsSubfolderLabel": {
+    "message": "Download subfolder"
+  },
+  "optionsSubfolderPlaceholder": {
+    "message": "Example: TNEF  (empty = Downloads root)"
+  },
+  "optionsSubfolderDesc": {
+    "message": "Folder inside your Downloads directory where files will be saved."
+  },
+  "optionsSectionLogs": {
+    "message": "Diagnostics and logs"
+  },
+  "optionsEnableLogsTitle": {
+    "message": "Save diagnostic logs"
+  },
+  "optionsEnableLogsDesc": {
+    "message": "Records conversion events, errors, and add-on decisions to review issues when a user reports freezes or strange openings."
+  },
+  "optionsExportLogs": {
+    "message": "Export logs"
+  },
+  "optionsClearLogs": {
+    "message": "Clear logs"
+  },
+  "optionsLogsLoading": {
+    "message": "Loading log status..."
+  },
+  "optionsLogsEmpty": {
+    "message": "No logs have been saved yet."
+  },
+  "optionsLogsSummaryLatest": {
+    "message": "$1 records saved. Latest event: $2 ($3).",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      },
+      "3": {
+        "content": "$3"
+      }
+    }
+  },
+  "optionsLogsSummary": {
+    "message": "$1 records saved.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsLogsReadError": {
+    "message": "Error reading logs: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsSaveChanges": {
+    "message": "Save changes"
+  },
+  "optionsSaved": {
+    "message": "✔ Saved"
+  },
+  "optionsExportLogsSuccess": {
+    "message": "Logs exported to Downloads."
+  },
+  "optionsExportLogsErrorGeneric": {
+    "message": "The logs could not be exported"
+  },
+  "optionsExportLogsError": {
+    "message": "Error exporting logs: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsClearLogsSuccess": {
+    "message": "Logs cleared."
+  },
+  "optionsClearLogsErrorGeneric": {
+    "message": "The logs could not be cleared"
+  },
+  "optionsClearLogsError": {
+    "message": "Error clearing logs: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsFooterRepo": {
+    "message": "Repository"
+  },
+  "previewPageTitle": {
+    "message": "LookOut Preview"
+  },
+  "previewLoadingName": {
+    "message": "Loading..."
+  },
+  "previewLoadingPanel": {
+    "message": "Preparing preview..."
+  },
+  "previewBtnDownload": {
+    "message": "Save"
+  },
+  "previewBtnClose": {
+    "message": "Close"
+  },
+  "previewNoPreview": {
+    "message": "This file type does not have a built-in preview. Use Save to open it with your system."
+  },
+  "previewSaveError": {
+    "message": "The file could not be saved."
+  },
+  "previewInvalidTarget": {
+    "message": "The file to display could not be identified."
+  },
+  "previewNoLongerAvailable": {
+    "message": "The file is no longer available."
+  },
+  "previewFileUnknown": {
+    "message": "unknown"
+  },
+  "inlineTitleExtracted": {
+    "message": "Files extracted from winmail.dat"
+  },
+  "inlineButtonOpen": {
+    "message": "👁 Open"
+  },
+  "inlineButtonSave": {
+    "message": "⬇ Save"
+  },
+  "inlineOperationFailed": {
+    "message": "Operation failed"
+  },
+  "inlineDoneOpen": {
+    "message": "✔ Opened"
+  },
+  "inlineDoneSave": {
+    "message": "✔ Saved"
+  },
+  "inlineFileUnknown": {
+    "message": "unknown"
+  },
+  "notifSavedTitle": {
+    "message": "Milydat - Saved files"
+  },
+  "notifSavedSome": {
+    "message": "✔ $1 saved ($2 already existed)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifSavedSingle": {
+    "message": "✔ Saved: \"$1\"",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifSavedMany": {
+    "message": "✔ $1 files extracted from winmail.dat",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifReplacedTitle": {
+    "message": "Milydat - Converted message"
+  },
+  "notifReplacedMessage": {
+    "message": "A clean copy with normal attachments was created and the original was sent to Trash."
+  },
+  "notifPartialTitle": {
+    "message": "Milydat - Partial conversion"
+  },
+  "notifPartialMessage": {
+    "message": "The full message could not be replaced. The add-on manual functions remain available."
+  },
+  "notifReadyTitle": {
+    "message": "Milydat - Files ready"
+  },
+  "notifReadySingle": {
+    "message": "📎 \"$1\" ready to save",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifReadyMany": {
+    "message": "📎 $1 files ready to save",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorFolderNotWritable": {
+    "message": "The message does not belong to a writable folder."
+  },
+  "errorInvalidIndex": {
+    "message": "Invalid index"
+  },
+  "errorAttachmentNotFound": {
+    "message": "Attachment not found"
+  },
+  "errorNoActiveMessage": {
+    "message": "There is no active message"
+  },
+  "errorOpenFailed": {
+    "message": "The file could not be opened"
+  },
+  "errorSaveFailed": {
+    "message": "The file could not be saved"
+  },
+  "errorSaveOriginalFailed": {
+    "message": "The original attachment could not be saved"
+  },
+  "popupIntegrityWarning": {
+    "message": "Damaged or unsupported TNEF. Conversion was not possible. The original message and winmail.dat are preserved."
+  },
+  "popupRecoveredCount": {
+    "message": "$1 files recovered · original preserved"
+  },
+  "optionsUnsaved": {
+    "message": "Unsaved changes"
+  },
+  "optionsSaveFailed": {
+    "message": "Could not save. Try again."
+  },
+  "popupPartialRecovery": {
+    "message": "Partial recovery: $1 intact files available for manual saving. Damaged TNEF; original preserved."
+  }
+}

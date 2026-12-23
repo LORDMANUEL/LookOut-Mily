@@ -1,4 +1,64 @@
-# LookOut-Mily — convertidor TNEF para Thunderbird
+<div align="center">
+  <img src="docs/assets/logo-64.png" alt="Logo LookOut-Mily" width="76">
+  <h1>LookOut-Mily 3.7 · Aurora</h1>
+  <p><strong>De winmail.dat a tus documentos, sin alterar el correo original.</strong></p>
+  <a href="https://lordmanuel.github.io/LookOut-Mily/"><img alt="Web" src="https://img.shields.io/badge/Web-LookOut--Mily-3157d8?style=for-the-badge"></a>
+  <img alt="Edición ATN: 83 checks sin hallazgos" src="https://img.shields.io/badge/ATN%20linter-83%20checks-008477?style=for-the-badge">
+  <img alt="Thunderbird 162 verificado" src="https://img.shields.io/badge/Thunderbird-162%20QA-f4d58b?style=for-the-badge">
+</div>
+
+## Descargas 3.7.0
+
+| Edición | Uso | Enlace |
+|---|---|---|
+| GitHub | Instalación manual, canal autohospedado | [Descargar XPI](https://raw.githubusercontent.com/LORDMANUEL/LookOut-Mily/main/lookout-mily-3.7.0.xpi) |
+| ATN | Candidata para revisión de Thunderbird Add-ons, sin actualización externa | [Descargar XPI ATN](https://raw.githubusercontent.com/LORDMANUEL/LookOut-Mily/main/lookout-mily-3.7.0-atn.xpi) |
+| Integridad | Comparar SHA-256 antes de instalar | [SHA256SUMS-3.7.0.txt](SHA256SUMS-3.7.0.txt) |
+
+**Distribución gradual:** la 3.7.0 está disponible para instalación manual; el canal automático conserva la 3.6.0 hasta completar el piloto. La edición ATN aprobó el linter, pero no implica aprobación ni publicación en el catálogo. Usa [GitHub Releases](https://github.com/LORDMANUEL/LookOut-Mily/releases) para consultar las versiones.
+
+## Experiencia Aurora
+
+- Zafiro, menta, blanco y dorado; modo oscuro adaptable y botón de guardado visible.
+- Convierte automáticamente **al abrir el mensaje** si se habilita crear copia. No escanea todas las bandejas.
+- TNEF corrupto: recupera grupos íntegros anteriores al primer daño verificado; no reinterpreta datos corruptos. Crea una copia **[TNEF parcial]** con los archivos recuperados y el winmail.dat original; si no recupera ninguno, crea **[TNEF no convertido]**.
+- El texto del mensaje nunca recibe avisos añadidos. El diagnóstico aparece en una notificación discreta opcional y en el panel.
+- Original intacto, con control de duplicados incluso al abrir el mismo correo en dos pestañas; sin permiso de eliminación de mensajes.
+- Mensajes firmados o cifrados quedan protegidos y no se reescriben. El cifrado requiere su clave legítima.
+
+### Capturas reales de Thunderbird 162 · Windows 11
+
+<p align="center"><img src="docs/screenshots/v3.7/01-configuracion.png" alt="LookOut-Mily 3.7 Aurora, opciones y configuración guardada" width="830"></p>
+<p align="center"><img src="docs/screenshots/v3.7/02-correo-parcial.png" alt="Copia parcial con texto original, winmail.dat y dos archivos recuperados" width="830"></p>
+<p align="center"><img src="docs/screenshots/v3.7/03-conversion-completa.png" alt="Cuatro originales y cuatro copias; adjuntos válidos incluidos archivos vacíos" width="830"></p>
+
+## Uso diario
+
+1. Instala el XPI elegido desde Complementos y temas → engranaje → Instalar complemento desde archivo. Reinicia Thunderbird si es necesario.
+2. En opciones, activa **Convertir al abrir el correo** y **Crear una copia convertida (conservar original)**; pulsa Guardar configuración.
+3. Abre un correo con winmail.dat. Thunderbird presenta la copia con adjuntos normales directamente; consulta el asunto si es parcial o no convertido.
+4. Si quieres, activa notificaciones o guarda archivos manualmente desde el panel. El original nunca se elimina.
+5. Usa una copia de seguridad y prueba primero en un perfil de laboratorio antes de instalar en todas las PC.
+
+## Verificación 3.7.0 · 23/12/2026
+
+| Control | Resultado |
+|---|---|
+| Thunderbird 162.0 real, perfil offline Windows | 4 originales + 4 copias; 1 completa, 2 parciales, 1 no convertible |
+| Integridad | Cuerpo de cada copia idéntico en el caso de texto plano; SHA-256 de adjuntos coincidente |
+| Corpus TNEF | 12/12 muestras públicas y regresiones sintéticas |
+| Duplicación | Regresión concurrente y reapertura aprobadas |
+| Linter ATN oficial | 83 comprobaciones, 0 errores, 0 holds, 0 advertencias |
+| Compilación | Reproducible con Python 3; dos canales separados |
+
+[Manual técnico y pruebas](v3.7/README.md) · [Evidencia del linter](v3.7/ATN-lint-summary.json) · [Historial de cambios](CHANGELOG.md)
+
+Los correos y personas de las capturas son ficticios; no se usaron cuentas reales. La instalación masiva y revisión ATN no se certifican con estas pruebas.
+
+---
+
+## Historial de la versión 3.6.0
+
 
 [![LookOut-Mily 3.6.0](https://img.shields.io/badge/LookOut--Mily-3.6.0-13ad9c?style=for-the-badge)](https://github.com/LORDMANUEL/LookOut-Mily/releases/tag/v3.6.0)
 [![Website](https://img.shields.io/badge/Website-GitHub_Pages-236393?style=for-the-badge)](https://lordmanuel.github.io/LookOut-Mily/)

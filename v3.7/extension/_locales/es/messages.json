@@ -1,0 +1,366 @@
+{
+  "extensionName": {
+    "message": "LookOut-Mily"
+  },
+  "extensionDescription": {
+    "message": "Convierte automáticamente adjuntos TNEF / winmail.dat y reemplaza el correo por una copia limpia con adjuntos normales."
+  },
+  "actionTitle": {
+    "message": "LookOut-Mily"
+  },
+  "popupPageTitle": {
+    "message": "LookOut-Mily - Conversión TNEF"
+  },
+  "popupStatusLoading": {
+    "message": "Procesando adjuntos..."
+  },
+  "popupStatusNoTab": {
+    "message": "No se pudo determinar la pestaña activa."
+  },
+  "popupStatusCommError": {
+    "message": "Error al comunicarse con el complemento: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupStatusNoTnef": {
+    "message": "No se encontraron adjuntos TNEF / winmail.dat en este mensaje."
+  },
+  "popupSectionExtracted": {
+    "message": "📂 Archivos extraídos de winmail.dat"
+  },
+  "popupSectionOriginal": {
+    "message": "📎 Adjuntos originales del correo"
+  },
+  "popupButtonSaveAll": {
+    "message": "⬇ Guardar todos"
+  },
+  "popupFooterRepo": {
+    "message": "Repositorio"
+  },
+  "popupFooterOptions": {
+    "message": "Opciones"
+  },
+  "popupBadgeTnef": {
+    "message": "TNEF"
+  },
+  "popupFileUnknown": {
+    "message": "desconocido"
+  },
+  "popupButtonOpen": {
+    "message": "👁 Abrir"
+  },
+  "popupButtonOpenTitle": {
+    "message": "Abrir"
+  },
+  "popupButtonSave": {
+    "message": "↓ Guardar"
+  },
+  "popupButtonSaveTitle": {
+    "message": "Guardar"
+  },
+  "popupButtonSaved": {
+    "message": "✔ Ya guardado"
+  },
+  "popupPendingShort": {
+    "message": "⏳..."
+  },
+  "popupDoneOpen": {
+    "message": "✔ Abierto"
+  },
+  "popupDoneSave": {
+    "message": "✔ Guardado"
+  },
+  "popupSaveAllPending": {
+    "message": "⏳ Guardando..."
+  },
+  "popupSaveAllDone": {
+    "message": "✔ Todos guardados"
+  },
+  "popupErrorShort": {
+    "message": "✖ Error"
+  },
+  "optionsPageTitle": {
+    "message": "LookOut-Mily - Opciones"
+  },
+  "optionsHeading": {
+    "message": "LookOut-Mily - Opciones"
+  },
+  "optionsSectionAuto": {
+    "message": "Conversión automática"
+  },
+  "optionsAutoConvertTitle": {
+    "message": "Convertir automáticamente al abrir el correo"
+  },
+  "optionsAutoConvertDesc": {
+    "message": "Extrae los archivos del winmail.dat en cuanto abres el mensaje, sin necesidad de hacer clic en el popup. El winmail.dat original siempre se mantiene."
+  },
+  "optionsAutoSaveTitle": {
+    "message": "Guardar en disco automáticamente"
+  },
+  "optionsAutoSaveDesc": {
+    "message": "Además de convertir, descarga los archivos extraídos directamente a tu carpeta de Descargas."
+  },
+  "optionsReplaceTitle": {
+    "message": "Reemplazar el mensaje por una copia convertida"
+  },
+  "optionsReplaceDesc": {
+    "message": "Cuando sea posible, Milydat crea un nuevo correo con adjuntos normales, abre esa copia y manda el mensaje original con winmail.dat a la papelera."
+  },
+  "optionsSectionNotif": {
+    "message": "Notificaciones y carpeta"
+  },
+  "optionsShowNotifTitle": {
+    "message": "Mostrar notificación al convertir / guardar"
+  },
+  "optionsShowNotifDesc": {
+    "message": "Aparece una notificación de escritorio informando cuántos archivos se procesaron."
+  },
+  "optionsSubfolderLabel": {
+    "message": "Sub-carpeta de descarga"
+  },
+  "optionsSubfolderPlaceholder": {
+    "message": "Ej: TNEF  (vacío = raíz de Descargas)"
+  },
+  "optionsSubfolderDesc": {
+    "message": "Carpeta dentro de tu directorio de Descargas donde se guardarán los archivos."
+  },
+  "optionsSectionLogs": {
+    "message": "Diagnóstico y logs"
+  },
+  "optionsEnableLogsTitle": {
+    "message": "Guardar logs de diagnóstico"
+  },
+  "optionsEnableLogsDesc": {
+    "message": "Registra eventos de conversión, errores y decisiones del complemento para revisar incidencias cuando un usuario reporte bloqueos o aperturas extrañas."
+  },
+  "optionsExportLogs": {
+    "message": "Exportar logs"
+  },
+  "optionsClearLogs": {
+    "message": "Borrar logs"
+  },
+  "optionsLogsLoading": {
+    "message": "Cargando estado de logs..."
+  },
+  "optionsLogsEmpty": {
+    "message": "No hay logs guardados todavía."
+  },
+  "optionsLogsSummaryLatest": {
+    "message": "$1 registros guardados. Último evento: $2 ($3).",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      },
+      "3": {
+        "content": "$3"
+      }
+    }
+  },
+  "optionsLogsSummary": {
+    "message": "$1 registros guardados.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsLogsReadError": {
+    "message": "Error leyendo logs: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsSaveChanges": {
+    "message": "Guardar cambios"
+  },
+  "optionsSaved": {
+    "message": "✔ Guardado"
+  },
+  "optionsExportLogsSuccess": {
+    "message": "Logs exportados a Descargas."
+  },
+  "optionsExportLogsErrorGeneric": {
+    "message": "No se pudieron exportar los logs"
+  },
+  "optionsExportLogsError": {
+    "message": "Error exportando logs: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsClearLogsSuccess": {
+    "message": "Logs borrados."
+  },
+  "optionsClearLogsErrorGeneric": {
+    "message": "No se pudieron borrar los logs"
+  },
+  "optionsClearLogsError": {
+    "message": "Error borrando logs: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsFooterRepo": {
+    "message": "Repositorio"
+  },
+  "previewPageTitle": {
+    "message": "Vista previa LookOut"
+  },
+  "previewLoadingName": {
+    "message": "Cargando..."
+  },
+  "previewLoadingPanel": {
+    "message": "Preparando vista previa..."
+  },
+  "previewBtnDownload": {
+    "message": "Guardar"
+  },
+  "previewBtnClose": {
+    "message": "Cerrar"
+  },
+  "previewNoPreview": {
+    "message": "Este tipo de archivo no tiene vista previa integrada. Usa Guardar para abrirlo con tu sistema."
+  },
+  "previewSaveError": {
+    "message": "No se pudo guardar el archivo."
+  },
+  "previewInvalidTarget": {
+    "message": "No se pudo identificar el archivo a mostrar."
+  },
+  "previewNoLongerAvailable": {
+    "message": "El archivo ya no está disponible."
+  },
+  "previewFileUnknown": {
+    "message": "desconocido"
+  },
+  "inlineTitleExtracted": {
+    "message": "Archivos extraídos de winmail.dat"
+  },
+  "inlineButtonOpen": {
+    "message": "👁 Abrir"
+  },
+  "inlineButtonSave": {
+    "message": "⬇ Guardar"
+  },
+  "inlineOperationFailed": {
+    "message": "Operación fallida"
+  },
+  "inlineDoneOpen": {
+    "message": "✔ Abierto"
+  },
+  "inlineDoneSave": {
+    "message": "✔ Guardado"
+  },
+  "inlineFileUnknown": {
+    "message": "desconocido"
+  },
+  "notifSavedTitle": {
+    "message": "Milydat - Archivos guardados"
+  },
+  "notifSavedSome": {
+    "message": "✔ $1 guardados ($2 ya existentes)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifSavedSingle": {
+    "message": "✔ Guardado: \"$1\"",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifSavedMany": {
+    "message": "✔ $1 archivos extraídos de winmail.dat",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifReplacedTitle": {
+    "message": "Milydat - Correo convertido"
+  },
+  "notifReplacedMessage": {
+    "message": "Se creó una copia limpia con adjuntos normales y el original fue enviado a la papelera."
+  },
+  "notifPartialTitle": {
+    "message": "Milydat - Conversión parcial"
+  },
+  "notifPartialMessage": {
+    "message": "No se pudo reemplazar el correo completo. Quedan disponibles las funciones manuales del complemento."
+  },
+  "notifReadyTitle": {
+    "message": "Milydat - Archivos listos"
+  },
+  "notifReadySingle": {
+    "message": "📎 \"$1\" listo para guardar",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifReadyMany": {
+    "message": "📎 $1 archivos listos para guardar",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorFolderNotWritable": {
+    "message": "El mensaje no pertenece a una carpeta modificable."
+  },
+  "errorInvalidIndex": {
+    "message": "Índice inválido"
+  },
+  "errorAttachmentNotFound": {
+    "message": "Adjunto no encontrado"
+  },
+  "errorNoActiveMessage": {
+    "message": "No hay mensaje activo"
+  },
+  "errorOpenFailed": {
+    "message": "No se pudo abrir el archivo"
+  },
+  "errorSaveFailed": {
+    "message": "No se pudo guardar el archivo"
+  },
+  "errorSaveOriginalFailed": {
+    "message": "No se pudo guardar el adjunto original"
+  },
+  "popupIntegrityWarning": {
+    "message": "TNEF dañado o no compatible. No se pudo convertir. El mensaje y winmail.dat originales se conservan."
+  },
+  "popupRecoveredCount": {
+    "message": "$1 archivos recuperados · original conservado"
+  },
+  "optionsUnsaved": {
+    "message": "Cambios sin guardar"
+  },
+  "optionsSaveFailed": {
+    "message": "No se pudo guardar. Intentá de nuevo."
+  },
+  "popupPartialRecovery": {
+    "message": "Recuperación parcial: $1 archivos íntegros disponibles para guardar manualmente. TNEF dañado; el original se conserva."
+  }
+}

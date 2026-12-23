@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" data-i18n-document-title="previewPageTitle">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LookOut Preview</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: flex;
+      flex-direction: column;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f3f6fa;
+      color: #172033;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      background: #ffffff;
+      border-bottom: 1px solid #d9e1ec;
+    }
+    .title {
+      flex: 1;
+      min-width: 0;
+    }
+    .name {
+      font-size: 14px;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .meta {
+      margin-top: 2px;
+      font-size: 12px;
+      color: #667085;
+    }
+    .actions {
+      display: flex;
+      gap: 8px;
+    }
+    button {
+      border: none;
+      border-radius: 6px;
+      background: #0f69af;
+      color: #fff;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button.secondary {
+      background: #eef5fb;
+      color: #0f69af;
+      border: 1px solid #bfd4ea;
+    }
+    main {
+      flex: 1;
+      min-height: 0;
+      padding: 16px;
+    }
+    .panel {
+      height: 100%;
+      border: 1px solid #d9e1ec;
+      border-radius: 8px;
+      background: #fff;
+      overflow: hidden;
+    }
+    .center {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      padding: 24px;
+      text-align: center;
+      color: #5f6b7c;
+    }
+    .text-preview {
+      height: 100%;
+      margin: 0;
+      padding: 18px;
+      overflow: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+      font: 13px/1.5 Consolas, "SFMono-Regular", Menlo, monospace;
+      background: #fff;
+    }
+    iframe, object, img {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+      background: #fff;
+    }
+    img {
+      object-fit: contain;
+      background: #f7fafc;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="title">
+      <div id="file-name" class="name" data-i18n="previewLoadingName">Cargando…</div>
+      <div id="file-meta" class="meta"></div>
+    </div>
+    <div class="actions">
+      <button id="btn-download" data-i18n="previewBtnDownload">Guardar</button>
+      <button id="btn-close" class="secondary" data-i18n="previewBtnClose">Cerrar</button>
+    </div>
+  </header>
+  <main>
+    <div id="panel" class="panel">
+      <div class="center" data-i18n="previewLoadingPanel">Preparando vista previa…</div>
+    </div>
+  </main>
+  <script src="../i18n.js"></script>
+  <script src="preview.js"></script>
+</body>
+</html>
